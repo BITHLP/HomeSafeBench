@@ -1,4 +1,5 @@
 # HomeSafeBench Data
+> Download from [Huggingface](https://huggingface.co/datasets/Navinvue/HomeSafeBench)
 
 This directory contains the public training and test splits of HomeSafeBench.
 
